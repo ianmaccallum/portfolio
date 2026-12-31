@@ -83,7 +83,7 @@ const APPS: App[] = [
     appStoreUrl: 'https://apps.apple.com/us/app/drops-for-claude-code/id6760681118',
   },
   {
-    name: '/cards for Claude Code',
+    name: '/cards: Claude Code Flashcards',
     icon: logoSlashCards,
     description: 'Flashcards for Claude Code commands, hooks, and config.',
     appStoreUrl: 'https://apps.apple.com/us/app/cards-for-claude-code/id6770581039',
@@ -231,7 +231,7 @@ export function Apps() {
                         <Image
                           src={downloadAppStore}
                           alt="Download on the App Store"
-                          className="h-9 w-auto"
+                          className="h-10 w-auto"
                           unoptimized
                         />
                       </Link>
