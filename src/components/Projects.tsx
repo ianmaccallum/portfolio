@@ -86,7 +86,7 @@ const featuredProjects: Project[] = [
       'A printable link-in-bio for live musicians — tips, song requests, and feedback in one QR.',
   },
   {
-    name: 'Claude Drops',
+    name: 'Drops for Claude Code',
     logo: logoClaudeDrops,
     description: 'Never miss a Claude Code release — changelog, notifications, and widgets.',
     appStoreUrl: 'https://apps.apple.com/app/id6760681118',
@@ -166,7 +166,7 @@ function ProjectCard({ project }: { project: Project }) {
 
   const header = (
     <>
-      <div className="relative z-10 flex items-center gap-3">
+      <div className="relative z-10 flex flex-wrap items-center gap-x-3 gap-y-2">
         <ProjectLogo src={logo} bordered={bordered} />
         <h3 className="text-base font-semibold text-zinc-800">{name}</h3>
         {website && (
@@ -206,7 +206,7 @@ function ProjectCard({ project }: { project: Project }) {
             <Image
               src={downloadAppStore}
               alt="Download on the App Store"
-              className="h-9 w-auto"
+              className="h-10 w-auto"
               unoptimized
             />
           </Link>
